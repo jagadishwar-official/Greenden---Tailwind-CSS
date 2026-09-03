@@ -4,7 +4,7 @@ Greenden is a responsive plant store website built using **HTML** and **Tailwind
 
 ## 🚀 Live Demo
 
-> Add your GitHub Pages link here after deployment.
+https://jagadishwar-official.github.io/Greenden---Tailwind-CSS/index.html
 
 ## ✨ Features
 
